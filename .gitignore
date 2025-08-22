@@ -1,0 +1,5 @@
+/vendor/STM32CubeG0/
+build/
+.cache/
+compile_commands.json
+
