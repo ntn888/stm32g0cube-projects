@@ -1,11 +1,13 @@
-//#include <stdint.h>
-#include "stm32g0xx_hal.h"
+
+//#include "stm32g0xx_hal.h"
+#include "stm32g0xx_hal_msp.h"
 
 #define LED_PIN 4
 
 int main(void)
 {
   HAL_Init();
+  SystemClock_Config();
   __HAL_RCC_GPIOA_CLK_ENABLE();
   
   GPIO_InitTypeDef  GPIO_InitStruct;
