@@ -103,6 +103,7 @@ LDFLAGS =  \
  -T $(LDSCRIPT) \
  --specs=nano.specs \
  -specs=nosys.specs -lc -lm \
+ -Wl,-Map=$(BUILD_DIR)/$(TARGET).map \
  -Wl,--gc-sections \
  -Wl,--print-memory-usage \
  -Wl,--no-warn-rwx-segments

@@ -20,7 +20,7 @@ OPT = -Os
 #######################################
 # Build path
 BUILD_DIR = build
-VND_DIR = ../../vendor
+VND_DIR = ../../../vendor
 
 ######################################
 # source
